@@ -4774,9 +4774,9 @@
     },
     "done": true
   },
-  "minecraft:recipes/misc/green_dye": {
+  "minecraft:recipes/misc/brick": {
     "criteria": {
-      "has_cactus": "2026-12-05 16:12:46 +0100"
+      "has_clay_ball": "2026-12-05 14:19:07 +0100"
     },
     "done": true
   },
@@ -4786,9 +4786,9 @@
     },
     "done": true
   },
-  "minecraft:recipes/misc/brick": {
+  "minecraft:recipes/misc/green_dye": {
     "criteria": {
-      "has_clay_ball": "2026-12-05 14:19:07 +0100"
+      "has_cactus": "2026-12-05 16:12:46 +0100"
     },
     "done": true
   },
